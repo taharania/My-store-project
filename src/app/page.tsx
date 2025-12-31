@@ -1,101 +1,62 @@
-import Image from "next/image";
-
-export default function Home() {
+export default async function HomePage() {
   return (
-    <div className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 font-[family-name:var(--font-geist-sans)]">
-      <main className="flex flex-col gap-8 row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="https://nextjs.org/icons/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="list-inside list-decimal text-sm text-center sm:text-left font-[family-name:var(--font-geist-mono)]">
-          <li className="mb-2">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] px-1 py-0.5 rounded font-semibold">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li>Save and see your changes instantly.</li>
-        </ol>
+    <section className="py-20 bg-red-400">
+      <div className="mx-auto max-w-6xl px-6 ">
+        
+        {/* Hero Card */}
+        <div className="rounded-2xl border bg-white px-10 py-16 shadow-sm text-center">
+          <h1 className="text-4xl font-bold tracking-tight text-zinc-900">
+            Welcome to taha Store
+          </h1>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="https://nextjs.org/icons/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:min-w-44"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+          <p className="mx-auto mt-4 max-w-2xl text-lg text-zinc-600">
+            Discover my store full 
+            of amazing products at unbeatable prices. Shop now and enjoy exclusive deals!
+            
+          </p>
+
+          {/* CTA Buttons */}
+          <div className="mt-8 flex justify-center gap-4">
+            <a
+              href="/products"
+              className="rounded-md bg-red-600 px-6 py-3 text-white text-sm font-medium hover:bg-red-700 transition"
+            >
+              Browse Products
+            </a>
+
+            <a
+              href="/cart"
+              className="rounded-md border bg-orange-300 border-zinc-300 px-6 py-3 text-sm font-medium text-zinc-700 hover:bg-zinc-100 transition"
+            >
+              View Cart
+            </a>
+          </div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-6 flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="https://nextjs.org/icons/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+
+        {/* Benefits Section */}
+        <div className="mt-16 grid grid-cols-1 gap-10 sm:grid-cols-3 text-center">
+          <div>
+            <h3 className="text-lg font-semibold">🚚 Fast Delivery</h3>
+            <p className="mt-2 text-sm text-zinc-600">
+              Quick and reliable shipping on all orders.
+            </p>
+          </div>
+
+          <div>
+            <h3 className="text-lg font-semibold">🔒 Secure Payments</h3>
+            <p className="mt-2 text-sm text-zinc-600">
+              Powered by Stripe for safe and smooth checkout.
+            </p>
+          </div>
+
+          <div>
+            <h3 className="text-lg font-semibold">⭐ Quality Products</h3>
+            <p className="mt-2 text-sm text-zinc-600">
+              Curated items with excellent value and design.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
   );
 }

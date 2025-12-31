@@ -1,4 +1,91 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+# My Shop
+
+My Shop is a modern e-commerce web application built with Next.js, Prisma, and Tailwind CSS. It features user authentication, product management, shopping cart, order processing, and Stripe integration for secure payments. The project is designed for scalability, maintainability, and a seamless user experience.
+
+## Features
+
+- User authentication (register, login, logout)
+- Role-based access (admin, user)
+- Product catalog with images and quick view
+- Shopping cart and checkout flow
+- Order management and order history
+- Stripe payment integration
+- Admin dashboard for product management
+- Responsive design with Tailwind CSS
+- Dark mode support
+
+## Tech Stack
+
+- [Next.js](https://nextjs.org/) (App Router)
+- [React](https://react.dev/)
+- [Prisma ORM](https://www.prisma.io/)
+- [SQLite](https://www.sqlite.org/) (default, configurable)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Stripe API](https://stripe.com/)
+- [Zustand](https://zustand-demo.pmnd.rs/) (state management)
+
+## Getting Started
+
+### Prerequisites
+- Node.js 18+
+- npm, yarn, pnpm, or bun
+
+### Installation
+
+1. Clone the repository:
+	```bash
+	git clone <your-repo-url>
+	cd my-shop
+	```
+2. Install dependencies:
+	```bash
+	npm install
+	# or
+	yarn install
+	# or
+	pnpm install
+	# or
+	bun install
+	```
+3. Set up environment variables:
+	- Copy `.env.example` to `.env` and fill in required values (e.g., `DATABASE_URL`, `STRIPE_SECRET_KEY`).
+4. Run database migrations and seed data:
+	```bash
+	npx prisma migrate deploy
+	npx prisma db seed
+	```
+5. Start the development server:
+	```bash
+	npm run dev
+	```
+6. Visit [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Usage
+
+- Register a new account or log in.
+- Browse products, add to cart, and proceed to checkout.
+- Admins can add/edit products via the admin dashboard.
+- View order history and details after purchase.
+
+## Project Structure
+
+- `src/app` – Application routes and pages
+- `src/components` – Reusable UI components
+- `src/lib` – Utility libraries (auth, session, prisma, store)
+- `prisma/` – Prisma schema and migrations
+- `public/` – Static assets (images, fonts)
+
+## Contributing
+
+Contributions are welcome! Please open issues or submit pull requests for improvements and bug fixes.
+
+## License
+
+This project is licensed under the ISC License.
+
+---
+Built with ❤️ using Next.js, Prisma, and Tailwind CSS.
 
 ## Getting Started
 
